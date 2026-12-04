@@ -1,3 +1,6 @@
+060d17c | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | update : modifikasi file laporan
+f845b81 | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | update : rubah format laporan
+310d0c1 | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | update : penambahan foto hasil uji dan riwayat commit
 a0188cf | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | update : perbarui foto bukti hasil asan
 68e9284 | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | update : tambah foto hasil asan
 d091049 | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | update : file laporan
@@ -6,7 +9,7 @@ a4b21ee | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | Tambah pengujian otomatis
 ace34d5 | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | Tambah menu interaktif dan main
 3867679 | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | Tambah modul laporan (F7) dan penyimpanan berkas
 7acca7c | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | Tambah modul anggota dan transaksi (F2, F3, F4, F8)
-af8c99e | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | Tambah modul buku (F1, F5, F6)
+af8c99e | I Putu Nanda Setyawan        | 2026-12-04 | Tambah modul buku (F1, F5, F6)
 c5db8a9 | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | Tambah header sipus.h dan modul utilitas
 4945c17 | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | Hapus file percobaan tes.cpp
 b913f8d | A.A Gede Raka Wahyu Dewangga | 2026-12-04 | Initial commit
