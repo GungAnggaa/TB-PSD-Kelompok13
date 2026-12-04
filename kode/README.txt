@@ -3,11 +3,11 @@ SiPus - Sistem Peminjaman Perpustakaan Mini
 Tugas Besar Proyek Pemrograman dan Struktur Data
 ================================================================================
 
-Kelompok   : 11
+Kelompok   : 13
 Kelas      : Pemrograman Struktur Data Kelas B
-Anggota 1  : I Komang Gede Sugiri Putra - 260530911009
-Anggota 2  : I Komang Jaga Dananjaya    - 260530911146
-Repositori : https://github.com/SugiriPutra/TB-PSD-Kelompok11.git
+Anggota 1  : inget isi
+Anggota 2  : inegt isi
+Repositori : https://github.com/GungAnggaa/TB-PSD-Kelompok13.git
 Video demo : lihat tautan_video.txt
 
 
@@ -202,7 +202,11 @@ dipakai tidak berubah.
 
 12. ALAT BANTU
 --------------------------------------------------------------------------------
-Claude AI (Anthropic) digunakan sebagai alat bantu untuk menyusun kode program dan
-kasus uji. Konsultasi ketika ada kesalahan  dalam menjalankan kode program, terutama pada saat 
-mengkonfigurasikan Linux dan ketika ada hal yang belum dimengerti. Penyusunan readme dan makefile
-berpatokan dengan apa yang sudah dirangkum oleh claude.
+Dalam pengerjaan Tugas Besar ini, saya memanfaatkan bantuan kecerdasan buatan 
+(Claude AI dan Gemini) sebagai mitra diskusi teknis untuk mengatasi berbagai kendala 
+di lapangan. Tantangan utama muncul sejak tahap persiapan lingkungan kerja, 
+mulai dari proses instalasi Ubuntu, mengintegrasikannya dengan Visual Studio Code, 
+hingga menghubungkan proyek ke repositori GitHub melalui Git di dalam VS Code. 
+Selain membantu debugging saat terjadi eror pada konfigurasi Linux dan penulisan kode program, 
+kedua AI ini juga berperan dalam merancang kasus uji (test cases) serta merangkum 
+struktur proyek yang menjadi acuan utama saya dalam menyusun README.md dan Makefile.
