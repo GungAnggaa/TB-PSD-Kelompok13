@@ -5,8 +5,8 @@ Tugas Besar Proyek Pemrograman dan Struktur Data
 
 Kelompok   : 13
 Kelas      : Pemrograman Struktur Data Kelas B
-Anggota 1  : inget isi
-Anggota 2  : inegt isi
+Anggota 1  : I Putu Nanda Setyawan 260530911103
+Anggota 2  : Anak Agung Gede Raka Wahyu Dewangga 260530911080
 Repositori : https://github.com/GungAnggaa/TB-PSD-Kelompok13.git
 Video demo : lihat tautan_video.txt
 
